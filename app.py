@@ -165,7 +165,7 @@ if question:
                     )
                     request = question
                 if simple:
-                    request += " Use very simple words and one everyday example."
+                    request += " Use very simple words and one everyday example. Keep the page citations."
             reply = st.write_stream(
                 rag.stream_answer(client, request, used, detailed or bool(picked))
             )
